@@ -11,6 +11,3 @@ Welcome to the Mocha wiki!
 
 
 
-### Resources
-
-*
