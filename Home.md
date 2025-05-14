@@ -4,7 +4,7 @@ Welcome to the Mocha wiki!
 | Name            | GitHub                                    |
 |-----------------|-------------------------------------------|
 | Tejas Narayan   | [Tjasn159](https://github.com/tjasn159)   |
-| Khushi Lad      | []                                        |
+| Khushi Lad      | [khushilad](https://github.com/khushilad) |
 | Vivaan Vir      |                                           |
 | 
 |
